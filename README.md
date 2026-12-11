@@ -20,11 +20,11 @@ Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vo
 
 ## Produktbilder
 
-<p>
-  <img src="assets/img/1.png" alt="Produktbild 1" width="300">
-  <img src="assets/img/2.png" alt="Produktbild 2" width="300">
-  <img src="assets/img/3.png" alt="Produktbild 3" width="300">
-</p>
+<img src="assets/img/1.png" alt="Produktbild 1" width="500">
+
+<img src="assets/img/2.png" alt="Produktbild 2" width="500">
+
+<img src="assets/img/3.png" alt="Produktbild 3" width="500">
 
 ## Download
 
