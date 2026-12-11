@@ -26,16 +26,6 @@ Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vo
 
 <img src="assets/img/3.png" alt="Produktbild 3" width="500">
 
-## Download
-
-Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weitergeben: `dist/PGP-Keygenerator-v1.3.3.html` (alles eingebettet, siehe Releases).
-
-## Nutzung
-
-1. Repo herunterladen (Code > Download ZIP) oder klonen.
-2. `PGP-Keygenerator.html` im Browser öffnen (Chrome, Edge, Firefox, Safari).
-3. Schlüsselpaar in der Oberfläche erzeugen und exportieren (Kopieren oder ZIP-Download).
-
 ## Lizenz
 
 Dieses Projekt steht unter der **GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later)**. Der vollständige Lizenztext: [gnu.org/licenses/lgpl-3.0](https://www.gnu.org/licenses/lgpl-3.0.html).
