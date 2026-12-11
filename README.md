@@ -2,6 +2,8 @@
 
 Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vollständig lokal im Browser, es werden keine Daten übertragen (die App verbietet Netzwerkzugriffe per Content-Security-Policy).
 
+Dieser PGP-Keygenerator arbeitet vollständig clientseitig und wurde so konzipiert, dass eingegebene Daten und erzeugte Schlüssel weder dauerhaft gespeichert noch übertragen werden. Die Schlüsselerzeugung und Verarbeitung erfolgen ausschließlich lokal im Browser. Eingegebene Daten und erzeugte Schlüssel werden weder an irgendeinen Server noch an externe Dienste übermittelt. Alle benötigten Komponenten sind in dieser Datei enthalten oder werden aus diesem Ordner geladen. Die Anwendung benötigt keine Internetverbindung. Schlüssel werden nur auf deinen ausdrücklichen Wunsch als Datei exportiert oder in die Zwischenablage kopiert.
+
 - **Version:** 1.3.3
 - **Plattformen:** Windows, Linux, macOS. Die App besteht aus einer HTML-Datei plus Ordner – auf allen Systemen identisch. Einfach `PGP-Keygenerator.html` im Browser öffnen.
 - **Offline:** Ja, nach dem Download ist keine Internetverbindung nötig.
