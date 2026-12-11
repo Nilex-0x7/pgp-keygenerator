@@ -36,26 +36,6 @@ Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weiterg
 2. `PGP-Keygenerator.html` im Browser öffnen (Chrome, Edge, Firefox, Safari).
 3. Schlüsselpaar in der Oberfläche erzeugen und exportieren (Kopieren oder ZIP-Download).
 
-## Repo-Struktur
-
-```
-PGP-Keygenerator.html            Einstiegspunkt der App
-assets/
-  css/pgp-keygenerator.css       Stylesheet
-  img/                           Produktbilder (werden in der README angezeigt)
-  js/
-    config.js                    Zentrale Konfiguration (Version, Schlüsselprofile)
-    translations.js              Alle Texte (DE/EN)
-    library-check.js             Laufzeitprüfung der Bibliotheken (OpenPGP.js, JSZip, WebCrypto)
-    pgp-keygenerator.js          Hauptlogik der App
-    vendor/
-      openpgp.min.js             OpenPGP.js v6.3.3 (LGPL, siehe NOTICE)
-      jszip.min.js               JSZip v3.10.2 (MIT)
-README.md
-LICENSE                          GNU LGPL v3.0 or later
-NOTICE                           Lizenzhinweise der eingebetteten Bibliotheken
-```
-
 ## Lizenz
 
 Dieses Projekt steht unter der **GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later)**. Der vollständige Lizenztext: [gnu.org/licenses/lgpl-3.0](https://www.gnu.org/licenses/lgpl-3.0.html).
