@@ -18,6 +18,18 @@ Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vo
 - ECC – Brainpool P384r1
 - ECC – Brainpool P512r1
 
+## Produktbilder
+
+![Produktbild 1](assets/img/1.png)
+
+![Produktbild 2](assets/img/2.png)
+
+![Produktbild 3](assets/img/3.png)
+
+![Schlüsseltyp-Auswahl in der App](assets/img/4.png)
+
+![Produktbild 5](assets/img/5.png)
+
 ## Download
 
 Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weitergeben: `dist/PGP-Keygenerator-v1.3.3.html` (alles eingebettet, siehe Releases).
@@ -34,6 +46,7 @@ Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weiterg
 PGP-Keygenerator.html            Einstiegspunkt der App
 assets/
   css/pgp-keygenerator.css       Stylesheet
+  img/                           Produktbilder (werden in der README angezeigt)
   js/
     config.js                    Zentrale Konfiguration (Version, Schlüsselprofile)
     translations.js              Alle Texte (DE/EN)
