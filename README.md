@@ -20,15 +20,15 @@ Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vo
 
 ## Produktbilder
 
-![Produktbild 1](assets/img/1.png)
+<img src="assets/img/1.png" alt="Produktbild 1" width="400">
 
-![Produktbild 2](assets/img/2.png)
+<img src="assets/img/2.png" alt="Produktbild 2" width="400">
 
-![Produktbild 3](assets/img/3.png)
+<img src="assets/img/3.png" alt="Produktbild 3" width="400">
 
-![Schlüsseltyp-Auswahl in der App](assets/img/4.png)
+<img src="assets/img/4.png" alt="Schlüsseltyp-Auswahl in der App" width="400">
 
-![Produktbild 5](assets/img/5.png)
+<img src="assets/img/5.png" alt="Produktbild 5" width="400">
 
 ## Download
 
