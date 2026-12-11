@@ -9,10 +9,14 @@ Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vo
 
 ## Unterstützte Schlüsseltypen
 
-- **RSA:** 4096 Bit, 8192 Bit
-- **ECC:** NIST P-384, NIST P-521, Curve25519, Brainpool P256r1, Brainpool P384r1, Brainpool P512r1
-
-![Schlüsseltyp-Auswahl in der App](assets/img/screenshot-schluesseltypen.png)
+- RSA - 4096 Bit
+- RSA - 8192 Bit
+- ECC – NIST P-384
+- ECC – NIST P-521
+- ECC - Curve25519
+- ECC – Brainpool P256r1
+- ECC – Brainpool P384r1
+- ECC – Brainpool P512r1
 
 ## Download
 
@@ -30,7 +34,6 @@ Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weiterg
 PGP-Keygenerator.html            Einstiegspunkt der App
 assets/
   css/pgp-keygenerator.css       Stylesheet
-  img/screenshot-schluesseltypen.png   Screenshot (README)
   js/
     config.js                    Zentrale Konfiguration (Version, Schlüsselprofile)
     translations.js              Alle Texte (DE/EN)
