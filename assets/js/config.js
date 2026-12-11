@@ -13,14 +13,14 @@
   });
 
   window.PGPKeyGeneratorConfig = Object.freeze({
-    appVersion: "v1.3.2",
+    appVersion: "v1.3.3",
     showUpdateNotice: true,
     libraryLabels: Object.freeze({
       jszip: "JSZip.js v3.10.2",
-      openpgp: "OpenPGP.js v.6.3.2",
+      openpgp: "OpenPGP.js v.6.3.3",
     }),
-    updateNoticeFromVersion: "v1.3.1",
-    updateNoticeId: "v1.3.1-to-v1.3.2",
+    updateNoticeFromVersion: "v1.3.2",
+    updateNoticeId: "v1.3.2-to-v1.3.3",
     updateNoticeStorageKey: "secunis_pgp_keygenerator_seen_update_notice",
     copyrightYear: 2026,
     keyProfiles,

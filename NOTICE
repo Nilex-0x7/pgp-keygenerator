@@ -1,8 +1,8 @@
-PGP-Keygenerator v1.3.2
+PGP-Keygenerator v1.3.3
 
 Dieses Programm enthaelt die eingebettete Bibliothek:
 
-  OpenPGP.js v6.3.2
+  OpenPGP.js v6.3.3
   Copyright (c) die Autoren von OpenPGP.js
   Lizenz: GNU Lesser General Public License (LGPL)
   Website: https://openpgpjs.org/

@@ -2,14 +2,14 @@
 
 Ein Mini-Programm zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Es läuft vollständig lokal im Browser, es werden keine Daten übertragen (die App verbietet Netzwerkzugriffe per Content-Security-Policy).
 
-- **Version:** 1.3.2
+- **Version:** 1.3.3
 - **Plattformen:** Windows, Linux, macOS. Die App besteht aus einer HTML-Datei plus Ordner – auf allen Systemen identisch. Einfach `PGP-Keygenerator.html` im Browser öffnen.
 - **Offline:** Ja, nach dem Download ist keine Internetverbindung nötig.
 - **Sprachen:** Deutsch und Englisch.
 
 ## Download
 
-Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weitergeben: `dist/PGP-Keygenerator-v1.3.2.html` (alles eingebettet, siehe Releases).
+Den kompletten Ordner findest du in diesem Repo. Fertige Einzeldatei zum Weitergeben: `dist/PGP-Keygenerator-v1.3.3.html` (alles eingebettet, siehe Releases).
 
 ## Nutzung
 
@@ -29,7 +29,7 @@ assets/
     library-check.js             Laufzeitprüfung der Bibliotheken (OpenPGP.js, JSZip, WebCrypto)
     pgp-keygenerator.js          Hauptlogik der App
     vendor/
-      openpgp.min.js             OpenPGP.js v6.3.2 (LGPL, siehe NOTICE)
+      openpgp.min.js             OpenPGP.js v6.3.3 (LGPL, siehe NOTICE)
       jszip.min.js               JSZip v3.10.2 (MIT)
 README.md
 LICENSE                          GNU LGPL v3.0 or later
@@ -40,4 +40,4 @@ NOTICE                           Lizenzhinweise der eingebetteten Bibliotheken
 
 Dieses Projekt steht unter der **GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later)**. Der vollständige Lizenztext: [gnu.org/licenses/lgpl-3.0](https://www.gnu.org/licenses/lgpl-3.0.html).
 
-Eingebettete Bibliotheken: **OpenPGP.js v6.3.2** (LGPL-3.0-or-later) und **JSZip v3.10.2** (MIT). Details siehe `NOTICE`, [openpgpjs.org](https://openpgpjs.org/) und [github.com/openpgpjs/openpgpjs](https://github.com/openpgpjs/openpgpjs).
+Eingebettete Bibliotheken: **OpenPGP.js v6.3.3** (LGPL-3.0-or-later) und **JSZip v3.10.2** (MIT). Details siehe `NOTICE`, [openpgpjs.org](https://openpgpjs.org/) und [github.com/openpgpjs/openpgpjs](https://github.com/openpgpjs/openpgpjs).

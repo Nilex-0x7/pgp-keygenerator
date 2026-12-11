@@ -12,9 +12,8 @@
     de: {
       badge: "Update-Hinweis",
       items: [
-        "Präzisere Passwort-Abgleichsmeldung: Identische, aber zu kurze Passwörter werden nicht mehr fälschlich als abweichend angezeigt",
-        "Alle Hinweis- und Fehlermeldungen sind jetzt zentral im zweisprachigen Übersetzungssystem (Deutsch/Englisch) gepflegt",
-        "Neuer Hinweis auf die längere Erstellungszeit bei der Generierung eines 8192-Bit-RSA-Schlüssels",
+        "Eingebettete OpenPGP.js-Bibliothek von v6.3.2 auf v6.3.3 aktualisiert (u. a. Fix beim Laden der Brainpool- und secp256k1-Abhängigkeiten)",
+        "Versionsanzeige der Bibliothek in der App und im Fußbereich auf v6.3.3 aktualisiert",
       ],
       thanks: "Danke, dass du diesen PGP-Keygenerator verwendest!",
       button: "Verstanden",
@@ -22,9 +21,8 @@
     en: {
       badge: "Update notice",
       items: [
-        "More precise password match feedback: identical but too-short passwords are no longer incorrectly flagged as mismatching",
-        "All notices and error messages are now maintained centrally in the bilingual translation system (German/English)",
-        "New hint about longer generation times when creating an 8192-bit RSA key",
+        "Embedded OpenPGP.js library updated from v6.3.2 to v6.3.3 (including a fix for loading the brainpool and secp256k1 dependencies)",
+        "Library version display in the app and in the footer updated to v6.3.3",
       ],
       thanks: "Thank you for using this PGP key generator!",
       button: "Got it",
