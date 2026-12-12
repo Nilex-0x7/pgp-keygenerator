@@ -33,6 +33,17 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP) – 100 % lokal im Bro
 - Funktioniert komplett offline nach dem Download
 - Als einzelne HTML-Datei nutzbar, OpenPGP.js v6.3.3 und JSZip v3.10.2 eingebettet
 
+## Wofür nutzbar?
+
+- **E-Mail-Verschlüsselung** – z. B. mit Thunderbird, Outlook (GpgOL) oder Apple Mail; Inhalte und Anhänge werden Ende-zu-Ende verschlüsselt (OpenPGP/MIME).
+- **Dateiverschlüsselung** – einzelne Dateien oder ganze Ordner lokal verschlüsseln, z. B. mit Gpg4win, Kleopatra oder `gpg -c`/`-e`.
+- **Signieren von Software & Releases** – Open-Source-Projekte signieren Releases/Tags, damit Nutzer prüfen können, dass nichts manipuliert wurde (z. B. Git-Tags mit `git tag -s`).
+- **Code-Signing & Commits** – Git-Commits signieren (`git commit -S`), um die Urheberschaft kryptografisch zu belegen.
+- **Authentifizierung bei SSH** – der private Schlüssel wird über `ssh-keygen`/`gpg-agent` für verschlüsselte Server-Logins genutzt.
+- **Verschlüsselte Backups & Cloud-Speicher** – Backups vor dem Upload in die Cloud verschlüsseln, sodass nur der Schlüsselinhaber sie lesen kann.
+- **Passwort-Manager & Secrets** – z. B. `pass` (password-store) verschlüsselt gespeicherte Zugangsdaten mit PGP.
+- **Messenger & Chat** – einige Clients (z. B. Delta Chat) nutzen OpenPGP für verschlüsselte Kommunikation.
+
 ## Sicherheit
 
 - **Content-Security-Policy (CSP):** `default-src 'none'`, `connect-src 'none'`, `script-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`, `frame-src 'none'`, `worker-src 'none'` – die App kann keine Netzwerkverbindungen aufbauen, keine externen Skripte laden und keine Formulare absenden.
