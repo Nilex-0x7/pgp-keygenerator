@@ -1,6 +1,6 @@
 # PGP-Keygenerator (Lokal)
 
-Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP) – 100 % lokal im Browser, ohne Server und ohne Datenübertragung (per Content-Security-Policy erzwungen). Schlüssel werden nur auf deinen ausdrücklichen Wunsch exportiert oder in die Zwischenablage kopiert.
+Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP) – 100 % lokal im Browser, ohne Server und ohne Datenübertragung (per Content-Security-Policy erzwungen).
 
 <img src="assets/img/1.png" alt="Produktbild 1" width="500">
 
