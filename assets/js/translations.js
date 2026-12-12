@@ -12,8 +12,7 @@
     de: {
       badge: "Update-Hinweis",
       items: [
-        "Eingebettete OpenPGP.js-Bibliothek von v6.3.2 auf v6.3.3 aktualisiert (u. a. Fix beim Laden der Brainpool- und secp256k1-Abhängigkeiten)",
-        "Versionsanzeige der Bibliothek in der App und im Fußbereich auf v6.3.3 aktualisiert",
+        "Design der Benutzeroberfläche modernisiert: dezente Farbverläufe, weichere Schatten, flüssigere Animationen",
       ],
       thanks: "Danke, dass du diesen PGP-Keygenerator verwendest!",
       button: "Verstanden",
@@ -21,8 +20,7 @@
     en: {
       badge: "Update notice",
       items: [
-        "Embedded OpenPGP.js library updated from v6.3.2 to v6.3.3 (including a fix for loading the brainpool and secp256k1 dependencies)",
-        "Library version display in the app and in the footer updated to v6.3.3",
+        "User interface design modernized: subtle color gradients, softer shadows, smoother animations",
       ],
       thanks: "Thank you for using this PGP key generator!",
       button: "Got it",
