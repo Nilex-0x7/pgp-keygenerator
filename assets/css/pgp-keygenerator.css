@@ -109,8 +109,9 @@ h1 {
   gap: 8px;
   margin: 0 0 4px;
   color: #1d1d22;
+  font-family: "Arial Black", "Segoe UI Black", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: clamp(1.22rem, 2.1vw, 1.75rem);
-  font-weight: 800;
+  font-weight: 900;
   line-height: 1.05;
   letter-spacing: -0.04em;
 }
