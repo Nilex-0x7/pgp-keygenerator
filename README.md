@@ -2,6 +2,8 @@
 
 Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Sie läuft vollständig lokal im Browser, es werden keine Daten übertragen (die App verbietet Netzwerkzugriffe per Content-Security-Policy) und keine Internetverbindung benötigt. Eingegebene Daten und erzeugte Schlüssel werden weder dauerhaft gespeichert noch an Server oder externe Dienste übermittelt; Schlüssel werden nur auf deinen ausdrücklichen Wunsch als Datei exportiert oder in die Zwischenablage kopiert.
 
+<img src="assets/img/1.png" alt="Produktbild 1" width="500">
+
 ## Funktionen
 
 **Schlüsselerzeugung**
@@ -40,10 +42,6 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Sie läuft vollständ
 - **Keine kryptographisch unsicheren Zufallszahlen:** Kein `Math.random` in App-Code und HTML; die Schlüsselerzeugung läuft über OpenPGP.js v6.3.3 (WebCrypto).
 - **Bibliotheks-Prüfung:** `assets/js/library-check.js` verifiziert beim Start, dass OpenPGP.js und JSZip korrekt geladen wurden und die nötigen Methoden vorhanden sind.
 - **Export nur auf ausdrücklichen Wunsch:** Schlüssel werden ausschließlich auf Klick als Datei (ZIP) exportiert oder in die Zwischenablage kopiert.
-
-## Produktbilder
-
-<img src="assets/img/1.png" alt="Produktbild 1" width="500">
 
 ## Lizenz
 
