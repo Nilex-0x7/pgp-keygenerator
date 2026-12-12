@@ -17,6 +17,7 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP) – 100 % lokal im Bro
 - ECC – Brainpool P512r1
 - Passwortlänge: mindestens 16 Zeichen
 - Erstellungs- und Ablaufdatum des Schlüsselpaares, inklusive Hinweistext
+- **Ausblick:** Post-Quanten-Kryptografie (PQC) wird mit kommenden OpenPGP-Standards (crypto-refresh) unterstützt, sobald OpenPGP.js entsprechende Algorithmen stabil bereitstellt.
 
 **Export & Bedienung**
 - Öffentlicher und privater Schlüssel als ZIP-Datei oder einzeln exportierbar
@@ -53,10 +54,6 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP) – 100 % lokal im Bro
 - **Keine kryptographisch unsicheren Zufallszahlen:** Kein `Math.random` in App-Code und HTML; die Schlüsselerzeugung läuft über OpenPGP.js v6.3.3 (WebCrypto).
 - **Bibliotheks-Prüfung:** `assets/js/library-check.js` verifiziert beim Start, dass OpenPGP.js und JSZip korrekt geladen wurden und die nötigen Methoden vorhanden sind.
 - **Export nur auf ausdrücklichen Wunsch:** Schlüssel werden ausschließlich auf Klick als Datei (ZIP) exportiert oder in die Zwischenablage kopiert.
-
-## Ausblick
-
-**Ausblick:** Post-Quanten-Kryptografie (PQC) wird mit kommenden OpenPGP-Standards (crypto-refresh) unterstützt, sobald OpenPGP.js entsprechende Algorithmen stabil bereitstellt.
 
 ## Lizenz
 
