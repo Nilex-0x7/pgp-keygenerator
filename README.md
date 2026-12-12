@@ -54,6 +54,10 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP) – 100 % lokal im Bro
 - **Bibliotheks-Prüfung:** `assets/js/library-check.js` verifiziert beim Start, dass OpenPGP.js und JSZip korrekt geladen wurden und die nötigen Methoden vorhanden sind.
 - **Export nur auf ausdrücklichen Wunsch:** Schlüssel werden ausschließlich auf Klick als Datei (ZIP) exportiert oder in die Zwischenablage kopiert.
 
+## Ausblick
+
+**Ausblick:** Post-Quanten-Kryptografie (PQC) wird mit kommenden OpenPGP-Standards (crypto-refresh) unterstützt, sobald OpenPGP.js entsprechende Algorithmen stabil bereitstellt.
+
 ## Lizenz
 
 Dieses Projekt steht unter der **GNU Lesser General Public License v3.0 or later (LGPL-3.0-or-later)**. Der vollständige Lizenztext: [gnu.org/licenses/lgpl-3.0](https://www.gnu.org/licenses/lgpl-3.0.html).
