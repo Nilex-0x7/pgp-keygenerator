@@ -8,8 +8,14 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Sie läuft vollständ
 ## Funktionen
 
 **Schlüsselerzeugung**
-- RSA mit 4096 oder 8192 Bit
-- ECC mit NIST P-384, NIST P-521, Curve25519 oder Brainpool P256r1/P384r1/P512r1
+- RSA - 4096 Bit
+- RSA - 8192 Bit
+- ECC – NIST P-384
+- ECC – NIST P-521
+- ECC - Curve25519
+- ECC – Brainpool P256r1
+- ECC – Brainpool P384r1
+- ECC – Brainpool P512r1
 - Passwortlänge: mindestens 16 Zeichen
 - Erstellungs- und Ablaufdatum des Schlüsselpaares, inklusive Hinweistext
 
@@ -24,17 +30,6 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Sie läuft vollständ
 - 100 % lokal im Browser, keine Server-Kommunikation (per CSP erzwungen)
 - Funktioniert komplett offline nach dem Download
 - Als einzelne HTML-Datei nutzbar, OpenPGP.js v6.3.3 und JSZip v3.10.2 eingebettet
-
-## Unterstützte Schlüsseltypen
-
-- RSA - 4096 Bit
-- RSA - 8192 Bit
-- ECC – NIST P-384
-- ECC – NIST P-521
-- ECC - Curve25519
-- ECC – Brainpool P256r1
-- ECC – Brainpool P384r1
-- ECC – Brainpool P512r1
 
 ## Produktbilder
 
