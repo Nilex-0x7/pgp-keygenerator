@@ -31,6 +31,16 @@ Eine App zum Erstellen von PGP-Schlüsselpaaren (OpenPGP). Sie läuft vollständ
 - Funktioniert komplett offline nach dem Download
 - Als einzelne HTML-Datei nutzbar, OpenPGP.js v6.3.3 und JSZip v3.10.2 eingebettet
 
+## Sicherheit
+
+- **Content-Security-Policy (CSP):** `default-src 'none'`, `connect-src 'none'`, `script-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`, `frame-src 'none'`, `worker-src 'none'` – die App kann keine Netzwerkverbindungen aufbauen, keine externen Skripte laden und keine Formulare absenden.
+- **Kein Inline-JavaScript:** Alle Skripte werden lokal aus `assets/js/` geladen (`script-src 'self'`).
+- **Keine Netzwerk-APIs im Code:** Weder `fetch`, `XMLHttpRequest`, `WebSocket`, `sendBeacon` noch `EventSource` werden verwendet (in HTML und JS geprüft).
+- **Keine dauerhafte Speicherung:** Weder `localStorage`, `sessionStorage`, `indexedDB` noch Cookies – Schlüssel und Eingaben bleiben nur im Arbeitsspeicher des Browser-Tabs.
+- **Keine kryptographisch unsicheren Zufallszahlen:** Kein `Math.random` in App-Code und HTML; die Schlüsselerzeugung läuft über OpenPGP.js v6.3.3 (WebCrypto).
+- **Bibliotheks-Prüfung:** `assets/js/library-check.js` verifiziert beim Start, dass OpenPGP.js und JSZip korrekt geladen wurden und die nötigen Methoden vorhanden sind.
+- **Export nur auf ausdrücklichen Wunsch:** Schlüssel werden ausschließlich auf Klick als Datei (ZIP) exportiert oder in die Zwischenablage kopiert.
+
 ## Produktbilder
 
 <img src="assets/img/1.png" alt="Produktbild 1" width="500">
